@@ -1,0 +1,97 @@
+implements </*public construct/function/class*/> from "file path here";
+implements <std> // imports the standard library
+
+namespace spec 
+{
+    class i {}; // class declaration
+    struct o {}; // structure declaration
+    enum p {}; // enumeration declaration
+    array d []; // array declaration
+    object f = {}; // object declaration
+
+    function m() {}; // function declaration
+    w() {}; // instance method declaration
+
+    // variables 
+
+    $a = 0; // int32 (signed)
+    $g = 0u; // int32 (unsigned)
+    $e = 0.0; // float32 (signed)
+    $b = ""; // string
+    $u = 'f'; // char (only one character is acceptable);
+
+    // fizzbuzz
+
+    for($i = 1; i <= 100; i++) {
+        if (i % 15 == 0) {
+            std ~print("FizzBuzz\n");
+        } else if (i % 3 == 0) {
+            std ~print("Fizz\n");
+        } else if (i % 5 == 0) {
+            std ~print("Buzz\n");
+        };
+    };
+
+    namespace spec::operators {
+        = // assign
+        == // comparison
+        * // multiply
+        / // divide 
+        - // subtract
+        + // addition
+        += // compound assignment (addition)
+        -= // compound assignment (subtraction)
+        > // more than
+        < // less than
+        <= // less than equals
+        >= // more than eqauls 
+        % // modulo 
+        ! // prefix: Logical NOT
+        & // Bitwise AND
+        && // Logical AND
+        | // Bitwise OR
+        || // Logical OR
+        :: // class/namespace extends 
+        ~ // prefix: Reference (equivalent to dot-notation)
+        ++ // increment
+        -- // decrement 
+        ; // statement/block terminator
+    };
+
+    namespace spec::keywords {
+        namespace keywords::endings {
+            end // exits the program with success
+            end_failure // exits the program with failure 
+            return // when used in functions it exits the function 
+        };
+
+        return: {}; // constructs, variables, functions you want to return and make public
+
+        if (/*condition*/) {
+            // do something
+        } else if (/*condition*/) {
+            // do something
+        } else {
+            // do something
+        };
+
+        switch (/*expression*/) {
+            case /*constant expresion*/:
+                /* code */
+            break;
+            
+            default:
+            break;
+        };
+
+        for(/*declaration*/; /*condition*/; /*interator*/) {
+            // do something
+        }; 
+
+        try {
+            /* code */
+        } catch(/*exception*/) {
+            /* code */
+        };        
+    };
+};
